@@ -1,9 +1,14 @@
 // ==UserScript==
 // @name         AI Studio Batch Exporter
+// @name:zh-CN   AI Studio 会话批量导出器
 // @namespace    local.orange.aistudio
-// @version      1.1.0
-// @author       aistudio-batch-exporter
-// @description  批量导出 AI Studio 全部会话为 Markdown，可勾选导出内容（用户消息/思考/回复任意组合），打包成单个 zip。SPA 内点击导航 + 官方 RPC 捕获，不滚动、不渲染页面，百级会话分钟级完成。
+// @version      1.1.1
+// @author       xiaoyuyu6420
+// @description  Export all your Google AI Studio conversations to Markdown (selective: user messages / thinking / replies), packaged as a single zip.
+// @description:zh-CN  批量导出 AI Studio 全部会话为 Markdown，可勾选导出内容（用户消息/思考/回复任意组合），打包成单个 zip。SPA 内点击导航 + 官方 RPC 捕获，不滚动、不渲染页面，百级会话分钟级完成。
+// @homepageURL  https://github.com/xiaoyuyu6420/aistudio-batch-exporter
+// @supportURL   https://github.com/xiaoyuyu6420/aistudio-batch-exporter/issues
+// @license      MIT
 // @match        https://aistudio.google.com/*
 // @run-at       document-start
 // @grant        none
