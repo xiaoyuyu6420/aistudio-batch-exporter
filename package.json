@@ -1,0 +1,10 @@
+{
+  "name": "aistudio-batch-exporter",
+  "version": "1.1.0",
+  "description": "批量导出 Google AI Studio 会话为 Markdown（可选用户消息/思考/回复任意组合），油猴插件 + Node 命令行",
+  "type": "module",
+  "scripts": {
+    "test": "node test-userscript.cjs"
+  },
+  "license": "MIT"
+}

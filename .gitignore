@@ -1,0 +1,12 @@
+# 用户私有导出数据——绝不入库
+raw-rpc/
+sessions/
+exports/
+user-corpus/
+gemini-corpus/
+all-sessions.json
+batch-log.txt
+
+# 测试与构建产物
+_test_out.zip
+node_modules/
