@@ -17,11 +17,13 @@
 
 前置：浏览器装好 [Tampermonkey](https://www.tampermonkey.net/) 扩展（Edge / Chrome / Firefox 均可）。
 
-1. 打开脚本直链，Tampermonkey 会自动弹出安装页 → 点「安装」：
+1. **Greasy Fork 一键安装（推荐）**：打开 <https://greasyfork.org/scripts/608407-ai-studio-batch-exporter> → 点「安装此脚本」，之后新版本自动更新。
+
+   或者直接从 GitHub 安装：打开脚本直链，Tampermonkey 会自动弹出安装页 → 点「安装」：
 
    <https://raw.githubusercontent.com/xiaoyuyu6420/aistudio-batch-exporter/main/ai-studio-batch-exporter.user.js>
 
-   或者：下载本仓库的 `ai-studio-batch-exporter.user.js`，**直接拖进浏览器窗口**安装。
+   也可以：下载本仓库的 `ai-studio-batch-exporter.user.js`，**直接拖进浏览器窗口**安装。
 
 2. 打开 [aistudio.google.com](https://aistudio.google.com)，页面右下角出现「⚡ AI Studio Exporter」面板即装好。
 
